@@ -1,0 +1,58 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+.site-header {
+    background-color: #333;
+    color: #fff;
+    padding: 20px;
+    text-align: center;
+    position:fixed;
+    width:100%;
+}
+.nav-link {
+    text-decoration: none;
+    color: #aee3ff;
+    padding: 10px 20px;
+    border: 1px solid #555;
+}
+.main-class {
+    background-color: #f0f0f0;
+    width:100%;
+    margin: 0 auto;
+    padding: 20px 0;
+    box-sizing: border-box;
+    background: linear-gradient(to bottom, #638cff, #f0f0f0);
+    min-height: 100vh;
+  
+}
+#main-content {
+    display: flex;
+    padding: 20px;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+}
+.blog-post {
+    background-color: #c6c6c6;
+    padding: 20px;
+    border-radius: 5px;
+    width: 300px;
+    margin-top: -120px;
+}
+.post-title {
+    font-size: 30px;
+    text-align: center;
+    color:#484848
+}
+.site-footer {
+    background-color: #333;
+    color: #fff;
+    text-align: center;
+    padding: 10px;
+    position: fixed;
+    width: 100%;
+    bottom: 0;
+}
